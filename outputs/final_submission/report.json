@@ -1,0 +1,2061 @@
+{
+  "meta": {
+    "dataset": "hotpot_100.json",
+    "mode": "real",
+    "num_records": 200,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 100,
+      "em": 0.86,
+      "avg_attempts": 1,
+      "avg_token_estimate": 1708.19,
+      "total_token_estimate": 170819,
+      "avg_latency_ms": 2520.78,
+      "total_latency_ms": 252077.94
+    },
+    "reflexion": {
+      "count": 100,
+      "em": 0.97,
+      "avg_attempts": 1.19,
+      "avg_token_estimate": 2433.73,
+      "total_token_estimate": 243373,
+      "avg_latency_ms": 3635.71,
+      "total_latency_ms": 363570.77
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.11,
+      "attempts_abs": 0.19,
+      "tokens_total_abs": 72554,
+      "latency_total_abs": 111492.83
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 86,
+      "wrong_final_answer": 14
+    },
+    "reflexion": {
+      "none": 97,
+      "wrong_final_answer": 3
+    },
+    "all_agents_combined": {
+      "none": 183,
+      "wrong_final_answer": 17
+    }
+  },
+  "examples": [
+    {
+      "qid": "hp_1",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Both Scott Derrickson and Ed Wood are American, so they were of the same nationality.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_2",
+      "agent_type": "react",
+      "gold_answer": "Chief of Protocol",
+      "predicted_answer": "The woman who portrayed Corliss Archer in *Kiss and Tell* was Shirley Temple, and she later held the U.S. government position of **Chief of Protocol of the United States**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_3",
+      "agent_type": "react",
+      "gold_answer": "Animorphs",
+      "predicted_answer": "**Animorphs** is the science fantasy young adult series told in first person. It has companion books like **The Hork-Bajir Chronicles**, which narrates the story of an enslaved world and alien species.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_4",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. The Laleli Mosque is located in Laleli, Fatih, Istanbul, while the Esma Sultan Mansion is in the Ortak\u00f6y neighborhood of Istanbul.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_5",
+      "agent_type": "react",
+      "gold_answer": "Greenwich Village, New York City",
+      "predicted_answer": "The director, Adriana Trigiani, is based in Greenwich Village, New York City.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_6",
+      "agent_type": "react",
+      "gold_answer": "YG Entertainment",
+      "predicted_answer": "2014 S/S is the debut album of WINNER, and WINNER was formed by **YG Entertainment**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_7",
+      "agent_type": "react",
+      "gold_answer": "Eenasul Fateh",
+      "predicted_answer": "Eenasul Fateh was known by his stage name **Aladin**. The consulting-related description, however, refers to **management consulting** as helping organizations improve their performance.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_8",
+      "agent_type": "react",
+      "gold_answer": "3,677 seated",
+      "predicted_answer": "The Lewiston Maineiacs played their home games at the Androscoggin Bank Colis\u00e9e, which has a capacity of **4,000 people**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_9",
+      "agent_type": "react",
+      "gold_answer": "Terry Richardson",
+      "predicted_answer": "Annie Morton is older than Terry Richardson. Annie Morton was born on October 8, 1970, while Terry Richardson was born on August 14, 1965.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_10",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Both Local H and For Against are described in the context as American bands from the United States.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_11",
+      "agent_type": "react",
+      "gold_answer": "Kansas Song",
+      "predicted_answer": "The fight song is **\u201cKansas Song (We\u2019re From Kansas)\u201d**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_12",
+      "agent_type": "react",
+      "gold_answer": "David Weissman",
+      "predicted_answer": "David Weissman co-wrote **The Family Man**, which stars Nicolas Cage and T\u00e9a Leoni.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_13",
+      "agent_type": "react",
+      "gold_answer": "1999",
+      "predicted_answer": "Guns N\u2019 Roses performed the promo in **1999**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_14",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. Based on the context, **Random House Tower** is used as the headquarters of publisher Random House and a luxury apartment complex, and **888 7th Avenue** is an office skyscraper that currently carries the Vornado Realty Trust corporate headquarters. Neither is described as being used **for real estate**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_15",
+      "agent_type": "react",
+      "gold_answer": "from 1986 to 2013",
+      "predicted_answer": "The football manager who recruited David Beckham was Alex Ferguson, and he managed Manchester United from **1986 to 2013**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_16",
+      "agent_type": "react",
+      "gold_answer": "9,984",
+      "predicted_answer": "Brown State Fishing Lake is in the United States, which has a population of about **331 million inhabitants**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_17",
+      "agent_type": "react",
+      "gold_answer": "the North Atlantic Conference",
+      "predicted_answer": "The North Atlantic Conference.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_18",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Both Giuseppe Verdi and Ambroise Thomas are opera composers.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_19",
+      "agent_type": "react",
+      "gold_answer": "1969 until 1974",
+      "predicted_answer": "Roger O. Egeberg served during the Nixon administration, and Richard Nixon was President of the United States from **1969 to 1974**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_20",
+      "agent_type": "react",
+      "gold_answer": "Robert Erskine Childers DSC",
+      "predicted_answer": "Robert Erskine Childers was from England. Henry Roth was an American novelist and short story writer.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_21",
+      "agent_type": "react",
+      "gold_answer": "Pedro Rodr\u00edguez",
+      "predicted_answer": "Besides Sergio P\u00e9rez, the other Mexican Formula One race car driver mentioned as having held a podium is **Pedro Rodr\u00edguez**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_22",
+      "agent_type": "react",
+      "gold_answer": "Sonic",
+      "predicted_answer": "The singer of **\u201cA Rather Blustery Day\u201d** is **Jim Cummings**, and he also voiced **Dr. Robotnik** \u2014 not a hedgehog.\n\nIf you meant a hedgehog from the context, it does not specify one for Jim Cummings.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_23",
+      "agent_type": "react",
+      "gold_answer": "keyboard function keys",
+      "predicted_answer": "The program was **Front Row**. Besides the Apple Remote, **the keyboard function keys** can also control Front Row.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_24",
+      "agent_type": "react",
+      "gold_answer": "Badly Drawn Boy",
+      "predicted_answer": "Badly Drawn Boy has the higher instrument-to-person ratio.\n\n- **Badly Drawn Boy** is described as a **multi-instrumentalist**, which means one person plays multiple instruments.\n- **Wolf Alice** is a **four-piece band** with members assigned to vocals, guitar, bass, and drums, so the instruments are spread across more people.\n\nSo, **Badly Drawn Boy** has the higher ratio.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_25",
+      "agent_type": "react",
+      "gold_answer": "World's Best Goalkeeper",
+      "predicted_answer": "Kasper Schmeichel\u2019s father, Peter Schmeichel, was voted the **IFFHS World\u2019s Best Goalkeeper** in **1992**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_26",
+      "agent_type": "react",
+      "gold_answer": "Barton Lee Hazlewood",
+      "predicted_answer": "The writer of **\u201cThese Boots Are Made for Walkin\u2019\u201d** was **Lee Hazlewood**.  \nThe person mentioned who died in **2007** was also **Lee Hazlewood**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_27",
+      "agent_type": "react",
+      "gold_answer": "1838",
+      "predicted_answer": "Virginia Commonwealth University was founded in **1838**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_28",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Both **Dictyosperma** and **Huernia** are described in the context as **genera**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_29",
+      "agent_type": "react",
+      "gold_answer": "Henry J. Kaiser",
+      "predicted_answer": "Yes. Kaiser Ventures was founded by Henry J. Kaiser, the American industrialist known as the father of modern American shipbuilding.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_30",
+      "agent_type": "react",
+      "gold_answer": "Arena of Khazan",
+      "predicted_answer": "The adventure is **Arena of Khazan**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_31",
+      "agent_type": "react",
+      "gold_answer": "2000",
+      "predicted_answer": "Poison\u2019s album **\u201cCrack a Smile...and More!\u201d**\u2014which includes **\u201cShut Up, Make Love\u201d**\u2014was released on **March 14, 2000**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_32",
+      "agent_type": "react",
+      "gold_answer": "Fujioka, Gunma",
+      "predicted_answer": "Buck-Tick hails from **Fujioka, Gunma, Japan**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_33",
+      "agent_type": "react",
+      "gold_answer": "Charles Eug\u00e8ne",
+      "predicted_answer": "Charles Nungesser was the French ace pilot and adventurer who flew **L'Oiseau Blanc** with Fran\u00e7ois Coli.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_34",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. **Freakonomics** is an **American documentary film**, but **In the Realm of the Hackers** is described as a **2003 Australian documentary**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_35",
+      "agent_type": "react",
+      "gold_answer": "Letters to Cleo",
+      "predicted_answer": "Screaming Trees had more members.  \n\n- **Letters to Cleo**: 6 members are listed.\n- **Screaming Trees**: 4 founding members are listed in the context, with later lineup changes noted.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_36",
+      "agent_type": "react",
+      "gold_answer": "October 1922",
+      "predicted_answer": "The Russian Civil War ended in **1923**, when Red control of the newly formed Soviet Union was assured.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_37",
+      "agent_type": "react",
+      "gold_answer": "2000",
+      "predicted_answer": "Seven Brief Lessons on Physics was written by Carlo Rovelli, who has worked in France since **2000**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_38",
+      "agent_type": "react",
+      "gold_answer": "World War II",
+      "predicted_answer": "The Livesey Hall War Memorial commemorates the fallen of **World War I and World War II**.  \nThe war with over 60 million casualties is **World War II**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_39",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. Elko Regional Airport is in Elko County, Nevada, while Gerald R. Ford International Airport is in Cascade Township near Grand Rapids, Michigan.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_40",
+      "agent_type": "react",
+      "gold_answer": "New York City",
+      "predicted_answer": "Ralph Hefferline was a psychology professor at Columbia University, which is located in **New York City**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_41",
+      "agent_type": "react",
+      "gold_answer": "Scotch Collie",
+      "predicted_answer": "The **Scotch Collie**. The context says the Scotch Collie\u2019s ancestors include **Gordon and Irish Setters**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_42",
+      "agent_type": "react",
+      "gold_answer": "Mumbai",
+      "predicted_answer": "Sachin Warrier worked for Tata Consultancy Services, which is headquartered in **Mumbai, Maharashtra**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_43",
+      "agent_type": "react",
+      "gold_answer": "1962",
+      "predicted_answer": "The manga series is **I\"s**, written and illustrated by **Masakazu Katsura**, who was born in **1962**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_44",
+      "agent_type": "react",
+      "gold_answer": "sovereignty",
+      "predicted_answer": "Giuseppe Arimondi died at the Battle of Adwa, and that battle secured **Ethiopian sovereignty** for Ethiopia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_45",
+      "agent_type": "react",
+      "gold_answer": "Nelson Rockefeller",
+      "predicted_answer": "Alfred Balk served as secretary of the Committee on the Employment of Minority Groups in the News Media under **Nelson Rockefeller**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_46",
+      "agent_type": "react",
+      "gold_answer": "Yellowcraig",
+      "predicted_answer": "The coastal area is **Yellowcraigs**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_47",
+      "agent_type": "react",
+      "gold_answer": "Phil Spector",
+      "predicted_answer": "The song is **\u201cTo Know Him Is to Love Him,\u201d** and it was written by **Phil Spector**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_48",
+      "agent_type": "react",
+      "gold_answer": "Organizations could come together to address global issues",
+      "predicted_answer": "A forum for Nobel Peace Laureates and Peace Laureate Organizations to address global issues and promote peace and human well-being.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_49",
+      "agent_type": "react",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Ferocactus is a genus of cacti, and Silene is a genus of flowering plants, so both are types of plants.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_50",
+      "agent_type": "react",
+      "gold_answer": "English Electric Canberra",
+      "predicted_answer": "The English Electric Canberra was the British first-generation jet-powered medium bomber used in the South West Pacific theatre of World War II.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_51",
+      "agent_type": "react",
+      "gold_answer": "2009 Big 12 Conference",
+      "predicted_answer": "The 2009 Big 12 Conference football season was the 14th season for that conference, and the Colorado Buffaloes played in it with a 2\u20136 conference record.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_52",
+      "agent_type": "react",
+      "gold_answer": "1,462",
+      "predicted_answer": "In 1991, Euromarch\u00e9 was bought by **Carrefour**, which operated **1,462 hypermarkets** at the end of 2016.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_53",
+      "agent_type": "react",
+      "gold_answer": "Indianapolis Motor Speedway",
+      "predicted_answer": "The **Indianapolis Motor Speedway** in **Indianapolis, Indiana** hosts the **Indianapolis 500**, a 500-mile race held every May.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_54",
+      "agent_type": "react",
+      "gold_answer": "Rome",
+      "predicted_answer": "The \u201cPrince of tenors,\u201d Franco Corelli, starred in the 1956 film **Tosca**, which was made in **Rome**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_55",
+      "agent_type": "react",
+      "gold_answer": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+      "predicted_answer": "On her third studio album, *Delirium*, Ellie Goulding worked with writers including **Max Martin, Savan Kotecha, and Ilya Salmanzadeh**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_56",
+      "agent_type": "react",
+      "gold_answer": "Marion, South Australia",
+      "predicted_answer": "Marion, South Australia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_57",
+      "agent_type": "react",
+      "gold_answer": "Drifting",
+      "predicted_answer": "D1NZ is based on **drifting**, the driving technique where the driver intentionally oversteers while maintaining control through a corner.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_58",
+      "agent_type": "react",
+      "gold_answer": "Keith Bostic",
+      "predicted_answer": "Keith Bostic is younger than Jerry Glanville.\n\n- Keith Bostic was born on **January 17, 1961**\n- Jerry Glanville was born on **October 14, 1941**",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_59",
+      "agent_type": "react",
+      "gold_answer": "35,124",
+      "predicted_answer": "Kirton End is located in the Boston district of Lincolnshire, so the city is **Boston**. According to the 2001 census, Boston had a population of **35,124**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_60",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. **Cypress** refers to a conifer group in the family **Cupressaceae**, and **Ajuga** is a genus of flowering plants in the mint family **Lamiaceae**. So **Ajuga is a genus**, but **Cypress is not given as a genus name in the context**\u2014it is described as a common name.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_61",
+      "agent_type": "react",
+      "gold_answer": "shortest player ever to play in the National Basketball Association",
+      "predicted_answer": "The former NBA player was **Muggsy Bogues**, and his distinction is that he is **the shortest player ever to play in the NBA**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_62",
+      "agent_type": "react",
+      "gold_answer": "Ronald Shusett",
+      "predicted_answer": "Steven Spielberg.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_63",
+      "agent_type": "react",
+      "gold_answer": "Adeline Virginia Woolf",
+      "predicted_answer": "Virginia Woolf was born earlier. She was born on 25 January 1882, while Emma Bull was born on 13 December 1954.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_64",
+      "agent_type": "react",
+      "gold_answer": "821",
+      "predicted_answer": "The nursery rhyme inspiring **\u201cWhat Are Little Girls Made Of?\u201d** is **\u201cWhat Are Little Boys Made Of?\u201d**, which has a **Roud Folk Song Index number of 821**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_65",
+      "agent_type": "react",
+      "gold_answer": "more than 70 countries",
+      "predicted_answer": "Scott Parkin has also been a vocal critic of **Halliburton**, which has operations in **more than 70 countries**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_66",
+      "agent_type": "react",
+      "gold_answer": "Charmed",
+      "predicted_answer": "Rose McGowan was best known for playing Paige Matthews in the WB supernatural drama series **Charmed**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_67",
+      "agent_type": "react",
+      "gold_answer": "International Boxing Hall of Fame",
+      "predicted_answer": "Vince Phillips held the IBF junior welterweight title, and the IBF is recognized by the **International Boxing Hall of Fame (IBHOF)**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_68",
+      "agent_type": "react",
+      "gold_answer": "Usher",
+      "predicted_answer": "The singer is **Usher**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_69",
+      "agent_type": "react",
+      "gold_answer": "Bill Murray",
+      "predicted_answer": "The context does not specify a younger brother for the guest stars of **The Hard Easy**. The only family relationship mentioned is **Brian Doyle-Murray**, who is the older brother of **Bill Murray**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_70",
+      "agent_type": "react",
+      "gold_answer": "Carabao Cup",
+      "predicted_answer": "The **EFL Cup**, known for sponsorship reasons as the **Carabao Cup**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_71",
+      "agent_type": "react",
+      "gold_answer": "Teen Titans Go!",
+      "predicted_answer": "Tara Strong\u2019s major voice role in the American animated television series based on the DC Comics superhero team the Teen Titans is **Raven** in **Teen Titans**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_72",
+      "agent_type": "react",
+      "gold_answer": "276,170 inhabitants",
+      "predicted_answer": "The city was Strasbourg, which had a population of **276,170 inhabitants** in 2014.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_73",
+      "agent_type": "react",
+      "gold_answer": "orange",
+      "predicted_answer": "People in the Netherlands wear **orange clothing** during Oranjegekte and Koningsdag.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_74",
+      "agent_type": "react",
+      "gold_answer": "Tromeo and Juliet",
+      "predicted_answer": "The 1996 loose adaptation was **Tromeo and Juliet**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_75",
+      "agent_type": "react",
+      "gold_answer": "William Jefferson Clinton",
+      "predicted_answer": "Robert Suettinger served as national intelligence officer under **Bill Clinton**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_76",
+      "agent_type": "react",
+      "gold_answer": "John John Florence",
+      "predicted_answer": "John John Florence",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_77",
+      "agent_type": "react",
+      "gold_answer": "Ann",
+      "predicted_answer": "The actress who plays Bobbi Bacha is **Sela Ward**, and her middle name is **Ann**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_78",
+      "agent_type": "react",
+      "gold_answer": "Apalachees",
+      "predicted_answer": "Alvaro Mexia had a diplomatic mission with the **Ais native population**.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_79",
+      "agent_type": "react",
+      "gold_answer": "British",
+      "predicted_answer": "Alfred Gell and Edmund Leach were both **British** social anthropologists.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_80",
+      "agent_type": "react",
+      "gold_answer": "1865",
+      "predicted_answer": "The King who made the 1925 Birthday Honours was **George V**, who was born in **1865**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_81",
+      "agent_type": "react",
+      "gold_answer": "Newport",
+      "predicted_answer": "East Lempster, New Hampshire is located in Sullivan County, and the county seat of Sullivan County is **Newport**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_82",
+      "agent_type": "react",
+      "gold_answer": "Bob Seger",
+      "predicted_answer": "The rock singer\u2019s stage name was **Bob Seger**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_83",
+      "agent_type": "react",
+      "gold_answer": "Conscription",
+      "predicted_answer": "Rostker v. Goldberg held that requiring **only men to register for the draft** was constitutional.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_84",
+      "agent_type": "react",
+      "gold_answer": "Mondelez International, Inc.",
+      "predicted_answer": "Handi-Snacks are sold by **Mondelez International**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_85",
+      "agent_type": "react",
+      "gold_answer": "Monica Lewinsky",
+      "predicted_answer": "Monica Lewinsky",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_86",
+      "agent_type": "react",
+      "gold_answer": "April 1, 1949",
+      "predicted_answer": "Paul Manafort was born on April 1, 1949.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_87",
+      "agent_type": "react",
+      "gold_answer": "1866",
+      "predicted_answer": "The novel **Crime and Punishment**, which **Nina** was based on, was first published in **1866**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_88",
+      "agent_type": "react",
+      "gold_answer": "Canary Islands, Spain",
+      "predicted_answer": "Teide National Park is located in **Tenerife**, in the **Canary Islands, Spain**.  \nGarajonay National Park is located in the **center and north of La Gomera**, also in the **Canary Islands, Spain**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_89",
+      "agent_type": "react",
+      "gold_answer": "250 million",
+      "predicted_answer": "The provided context does not say how many copies of **\u201cMrs. Bixby and the Colonel's Coat\u201d** sold. It only describes the story and mentions it is Roald Dahl\u2019s variation on a popular anecdote.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_90",
+      "agent_type": "react",
+      "gold_answer": "director",
+      "predicted_answer": "Chris Menges and Aram Avakian both worked as **film directors**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_91",
+      "agent_type": "react",
+      "gold_answer": "The Conversation",
+      "predicted_answer": "Andrew Jaspan was the co-founder of **The Conversation**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_92",
+      "agent_type": "react",
+      "gold_answer": "John Waters",
+      "predicted_answer": "John Waters hosted the 18th Independent Spirit Awards in 2002.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_93",
+      "agent_type": "react",
+      "gold_answer": "Las Vegas Strip in Paradise",
+      "predicted_answer": "Bill Cosby\u2019s third album, **Why Is There Air?**, was recorded at the **Flamingo Hotel in Las Vegas, Nevada** \u2014 on the **Las Vegas Strip in Paradise, Nevada**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_94",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. Gibson contains gin, but Zurracapote is made from red wine, fruit, sugar, and cinnamon, not gin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_95",
+      "agent_type": "react",
+      "gold_answer": "March and April",
+      "predicted_answer": "The annual documentary film festival presented by the **London Review of Books** is the **London International Documentary Festival (LIDF)**, and it is held in **March and April**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_96",
+      "agent_type": "react",
+      "gold_answer": "Fairfax County",
+      "predicted_answer": "Tysons Galleria is located in **Fairfax County, Virginia**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_97",
+      "agent_type": "react",
+      "gold_answer": "IT products and services",
+      "predicted_answer": "Bordan Tkachuk was the CEO of Viglen, which provides **IT products and services** such as storage systems, servers, workstations, and data/voice communications equipment.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_98",
+      "agent_type": "react",
+      "gold_answer": "Levni Yilmaz",
+      "predicted_answer": "Lev Yilmaz was known for animation. He is best known for his \u201cTales of Mere Existence\u201d animated comic series.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_99",
+      "agent_type": "react",
+      "gold_answer": "Beijing",
+      "predicted_answer": "The ambassador is based in **Beijing**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_100",
+      "agent_type": "react",
+      "gold_answer": "no",
+      "predicted_answer": "No. Based on the context, **Yingkou is a prefecture-level city**, while **Fuding is a county-level city**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_1",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Both Scott Derrickson and Ed Wood were American, so they were of the same nationality.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_2",
+      "agent_type": "reflexion",
+      "gold_answer": "Chief of Protocol",
+      "predicted_answer": "The woman who portrayed Corliss Archer in *Kiss and Tell* was Shirley Temple, and the government position she held was **Chief of Protocol of the United States**.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_3",
+      "agent_type": "reflexion",
+      "gold_answer": "Animorphs",
+      "predicted_answer": "Animorphs.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_4",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No. The Laleli Mosque is in Laleli, Fatih, Istanbul, while the Esma Sultan Mansion is in the Ortak\u00f6y neighborhood of Istanbul.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_5",
+      "agent_type": "reflexion",
+      "gold_answer": "Greenwich Village, New York City",
+      "predicted_answer": "The director, Adriana Trigiani, is based in **Greenwich Village, New York City**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_6",
+      "agent_type": "reflexion",
+      "gold_answer": "YG Entertainment",
+      "predicted_answer": "2014 S/S is the debut album of WINNER, and WINNER was formed by **YG Entertainment**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_7",
+      "agent_type": "reflexion",
+      "gold_answer": "Eenasul Fateh",
+      "predicted_answer": "Eenasul Fateh was known by the stage name **Aladin**. The context does not say he was a management consultant; the one described as helping organizations improve their performance as a consultant is **management consulting** in general, and **eLDee** is the person explicitly noted as an IT consultant.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_8",
+      "agent_type": "reflexion",
+      "gold_answer": "3,677 seated",
+      "predicted_answer": "The Lewiston Maineiacs played their home games at the Androscoggin Bank Colis\u00e9e, which can seat **4,000 people** (3,677 seated).",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_9",
+      "agent_type": "reflexion",
+      "gold_answer": "Terry Richardson",
+      "predicted_answer": "Terry Richardson is older. He was born on August 14, 1965, while Annie Morton was born on October 8, 1970.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp_10",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Local H is an American rock band, and For Against is described as a United States post-punk/dream pop band, so both are from the United States.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_11",
+      "agent_type": "reflexion",
+      "gold_answer": "Kansas Song",
+      "predicted_answer": "The fight song is **\u201cKansas Song (We\u2019re From Kansas)\u201d**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_12",
+      "agent_type": "reflexion",
+      "gold_answer": "David Weissman",
+      "predicted_answer": "David Weissman co-wrote **The Family Man**, which stars Nicolas Cage and T\u00e9a Leoni.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_13",
+      "agent_type": "reflexion",
+      "gold_answer": "1999",
+      "predicted_answer": "Guns N\u2019 Roses performed the promo in **1999**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_14",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_15",
+      "agent_type": "reflexion",
+      "gold_answer": "from 1986 to 2013",
+      "predicted_answer": "The football manager who recruited David Beckham was Alex Ferguson, who managed Manchester United from **1986 to 2013**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_16",
+      "agent_type": "reflexion",
+      "gold_answer": "9,984",
+      "predicted_answer": "Brown State Fishing Lake is in **the United States**, and the context does **not** provide a population for the country itself.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp_17",
+      "agent_type": "reflexion",
+      "gold_answer": "the North Atlantic Conference",
+      "predicted_answer": "The conference was formerly known as the **North Atlantic Conference** from 1988 to 1996.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_18",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Based on the context, Giuseppe Verdi is described as an Italian opera composer, and Ambroise Thomas is described as a French composer best known for his operas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_19",
+      "agent_type": "reflexion",
+      "gold_answer": "1969 until 1974",
+      "predicted_answer": "Roger O. Egeberg served under **Richard Nixon**, who was president from **1969 until 1974**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_20",
+      "agent_type": "reflexion",
+      "gold_answer": "Robert Erskine Childers DSC",
+      "predicted_answer": "Robert Erskine Childers was from England.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_21",
+      "agent_type": "reflexion",
+      "gold_answer": "Pedro Rodr\u00edguez",
+      "predicted_answer": "Besides Sergio P\u00e9rez, the other Mexican Formula One driver who has finished on the podium is **Pedro Rodr\u00edguez**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_22",
+      "agent_type": "reflexion",
+      "gold_answer": "Sonic",
+      "predicted_answer": "Sonic the Hedgehog",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_23",
+      "agent_type": "reflexion",
+      "gold_answer": "keyboard function keys",
+      "predicted_answer": "Aside from the Apple Remote, the program **Front Row** could also be controlled by the **keyboard function keys**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_24",
+      "agent_type": "reflexion",
+      "gold_answer": "Badly Drawn Boy",
+      "predicted_answer": "Badly Drawn Boy has the higher instrument-to-person ratio.\n\n- **Wolf Alice**: 4 people, with instruments listed as vocals, guitar, guitars, bass, drums, and vocals again \u2014 about **4 distinct instrument roles** across 4 members.\n- **Badly Drawn Boy**: described as a **multi-instrumentalist**, but only **one person**.\n\nSo, based on the context, **Badly Drawn Boy** has the higher ratio.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_25",
+      "agent_type": "reflexion",
+      "gold_answer": "World's Best Goalkeeper",
+      "predicted_answer": "Kasper Schmeichel\u2019s father, **Peter Schmeichel**, was voted **the IFFHS World\u2019s Best Goalkeeper** in **1992**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_26",
+      "agent_type": "reflexion",
+      "gold_answer": "Barton Lee Hazlewood",
+      "predicted_answer": "The writer of **\u201cThese Boots Are Made for Walkin'\u201d** was **Lee Hazlewood**.  \nThe person in the context who **died in 2007** was also **Lee Hazlewood**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_27",
+      "agent_type": "reflexion",
+      "gold_answer": "1838",
+      "predicted_answer": "Virginia Commonwealth University was founded in **1838**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_28",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Both **Dictyosperma** and **Huernia** are described in the context as **genera**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_29",
+      "agent_type": "reflexion",
+      "gold_answer": "Henry J. Kaiser",
+      "predicted_answer": "Yes \u2014 Kaiser Ventures was founded by **Henry J. Kaiser**, the American industrialist known as the father of modern American shipbuilding.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_30",
+      "agent_type": "reflexion",
+      "gold_answer": "Arena of Khazan",
+      "predicted_answer": "One adventure in **Tunnels & Trolls** is **Arena of Khazan**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_31",
+      "agent_type": "reflexion",
+      "gold_answer": "2000",
+      "predicted_answer": "The context says **\u201cShut Up, Make Love\u201d** is a song, not an album. It was released in **2000** as the first single from Poison\u2019s album **Crack a Smile... and More!**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_32",
+      "agent_type": "reflexion",
+      "gold_answer": "Fujioka, Gunma",
+      "predicted_answer": "Buck-Tick hails from Fujioka, Gunma, Japan.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_33",
+      "agent_type": "reflexion",
+      "gold_answer": "Charles Eug\u00e8ne",
+      "predicted_answer": "Charles Nungesser was the French ace pilot and adventurer who flew **L\u2019Oiseau Blanc** with Fran\u00e7ois Coli.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_34",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No. **Freakonomics** is described as an **American documentary film**, but **In the Realm of the Hackers** is described as an **Australian documentary**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_35",
+      "agent_type": "reflexion",
+      "gold_answer": "Letters to Cleo",
+      "predicted_answer": "Letters to Cleo had more members. The context lists **six members** for Letters to Cleo, while Screaming Trees is described with **four founding members** and later having a replacement drummer, indicating fewer members overall.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_36",
+      "agent_type": "reflexion",
+      "gold_answer": "October 1922",
+      "predicted_answer": "The Russian Civil War ended in **October 1922**.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_37",
+      "agent_type": "reflexion",
+      "gold_answer": "2000",
+      "predicted_answer": "Seven Brief Lessons on Physics was written by Carlo Rovelli, who has worked in France since **2000**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_38",
+      "agent_type": "reflexion",
+      "gold_answer": "World War II",
+      "predicted_answer": "The Livesey Hall War Memorial commemorates the fallen of **World War I and World War II**.  \nThe war with over 60 million casualties is **World War II**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_39",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No. Elko Regional Airport is in Elko County, Nevada, while Gerald R. Ford International Airport is in Cascade Township near Grand Rapids, Michigan.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_40",
+      "agent_type": "reflexion",
+      "gold_answer": "New York City",
+      "predicted_answer": "Ralph Hefferline was a psychology professor at Columbia University, which is located in New York City.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_41",
+      "agent_type": "reflexion",
+      "gold_answer": "Scotch Collie",
+      "predicted_answer": "The **Scotch Collie**. The context says the Scotch Collie\u2019s ancestors include **Gordon and Irish Setters**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_42",
+      "agent_type": "reflexion",
+      "gold_answer": "Mumbai",
+      "predicted_answer": "Sachin Warrier worked for Tata Consultancy Services, which is headquartered in Mumbai, Maharashtra.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_43",
+      "agent_type": "reflexion",
+      "gold_answer": "1962",
+      "predicted_answer": "The manga series is **I\"s**, written and illustrated by **Masakazu Katsura**, who was **born in 1962**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_44",
+      "agent_type": "reflexion",
+      "gold_answer": "sovereignty",
+      "predicted_answer": "Giuseppe Arimondi died at the Battle of Adwa, and that battle secured **Ethiopian sovereignty**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_45",
+      "agent_type": "reflexion",
+      "gold_answer": "Nelson Rockefeller",
+      "predicted_answer": "Alfred Balk served under Vice President **Nelson Rockefeller**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_46",
+      "agent_type": "reflexion",
+      "gold_answer": "Yellowcraig",
+      "predicted_answer": "Yellowcraig",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_47",
+      "agent_type": "reflexion",
+      "gold_answer": "Phil Spector",
+      "predicted_answer": "The writer was **Phil Spector**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_48",
+      "agent_type": "reflexion",
+      "gold_answer": "Organizations could come together to address global issues",
+      "predicted_answer": "A former Soviet statesman, Mikhail Gorbachev, initiated a forum for Nobel Peace Laureates and Peace Laureate Organizations to address global issues and promote peace and human well-being.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_49",
+      "agent_type": "reflexion",
+      "gold_answer": "yes",
+      "predicted_answer": "Yes. Ferocactus is a genus of cacti, and Silene is a genus of flowering plants, so both are types of plants.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_50",
+      "agent_type": "reflexion",
+      "gold_answer": "English Electric Canberra",
+      "predicted_answer": "The **English Electric Canberra** was the British first-generation jet-powered medium bomber used in the South West Pacific theatre of World War II.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_51",
+      "agent_type": "reflexion",
+      "gold_answer": "2009 Big 12 Conference",
+      "predicted_answer": "The **2009 Big 12 Conference football season** was the **14th season** for the conference as part of the NCAA Division I FBS football season. The Colorado Buffaloes that year played in the **Big 12 Conference** and finished **2\u20136 in conference play**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_52",
+      "agent_type": "reflexion",
+      "gold_answer": "1,462",
+      "predicted_answer": "In 1991, Euromarch\u00e9 was bought by **Carrefour**, which operated **1,462 hypermarkets** at the end of 2016.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_53",
+      "agent_type": "reflexion",
+      "gold_answer": "Indianapolis Motor Speedway",
+      "predicted_answer": "The **Indianapolis Motor Speedway** in **Indianapolis, Indiana** hosts the **Indianapolis 500**, a 500-mile race held every May.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_54",
+      "agent_type": "reflexion",
+      "gold_answer": "Rome",
+      "predicted_answer": "The \"Prince of tenors,\" Franco Corelli, starred in a film based on Puccini\u2019s opera **in Rome**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_55",
+      "agent_type": "reflexion",
+      "gold_answer": "Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+      "predicted_answer": "On her third studio album, **Delirium**, Ellie Goulding worked with **Max Martin, Savan Kotecha, and Ilya Salmanzadeh** as co-writers on **\u201cOn My Mind.\u201d**",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_56",
+      "agent_type": "reflexion",
+      "gold_answer": "Marion, South Australia",
+      "predicted_answer": "Marion, South Australia.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_57",
+      "agent_type": "reflexion",
+      "gold_answer": "Drifting",
+      "predicted_answer": "D1NZ is based on **drifting**, the driving technique of intentionally oversteering while maintaining control through a corner.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_58",
+      "agent_type": "reflexion",
+      "gold_answer": "Keith Bostic",
+      "predicted_answer": "Keith Bostic is younger than Jerry Glanville.\n\n- Keith Bostic was born **January 17, 1961**\n- Jerry Glanville was born **October 14, 1941**",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_59",
+      "agent_type": "reflexion",
+      "gold_answer": "35,124",
+      "predicted_answer": "Kirton End is located in the Boston district of Lincolnshire, England, so the relevant city is Boston. According to the 2001 census, Boston had a population of **35,124**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_60",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No. **Cypress** refers to conifer trees in the family **Cupressaceae**, and the context mentions the genus **Cupressus** as one of several cypress genera, but **Cypress** itself is not given as a genus name. **Ajuga**, however, is explicitly described as a **genus** of flowering plants.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_61",
+      "agent_type": "reflexion",
+      "gold_answer": "shortest player ever to play in the National Basketball Association",
+      "predicted_answer": "The former NBA player was **Muggsy Bogues**, and his distinction is that he was **the shortest player ever to play in the NBA**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_62",
+      "agent_type": "reflexion",
+      "gold_answer": "Ronald Shusett",
+      "predicted_answer": "Francis Ford Coppola was the executive producer.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp_63",
+      "agent_type": "reflexion",
+      "gold_answer": "Adeline Virginia Woolf",
+      "predicted_answer": "Virginia Woolf was born earlier. She was born on 25 January 1882, while Emma Bull was born on 13 December 1954.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_64",
+      "agent_type": "reflexion",
+      "gold_answer": "821",
+      "predicted_answer": "The nursery rhyme **\u201cWhat Are Little Boys Made Of?\u201d** has a **Roud Folk Song Index number of 821**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_65",
+      "agent_type": "reflexion",
+      "gold_answer": "more than 70 countries",
+      "predicted_answer": "Halliburton, which has operations in more than 70 countries.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_66",
+      "agent_type": "reflexion",
+      "gold_answer": "Charmed",
+      "predicted_answer": "Rose McGowan was best known for playing Paige Matthews in the WB supernatural drama series **Charmed**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_67",
+      "agent_type": "reflexion",
+      "gold_answer": "International Boxing Hall of Fame",
+      "predicted_answer": "The **International Boxing Hall of Fame (IBHOF)**.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp_68",
+      "agent_type": "reflexion",
+      "gold_answer": "Usher",
+      "predicted_answer": "Usher.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_69",
+      "agent_type": "reflexion",
+      "gold_answer": "Bill Murray",
+      "predicted_answer": "The younger brother is **Bill Murray**.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_70",
+      "agent_type": "reflexion",
+      "gold_answer": "Carabao Cup",
+      "predicted_answer": "The EFL Cup, currently known for sponsorship reasons as the **Carabao Cup**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_71",
+      "agent_type": "reflexion",
+      "gold_answer": "Teen Titans Go!",
+      "predicted_answer": "The series is **Teen Titans Go!**",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp_72",
+      "agent_type": "reflexion",
+      "gold_answer": "276,170 inhabitants",
+      "predicted_answer": "122nd SS-Standarte was formed in **Strasbourg**, and the city had **276,170 inhabitants** in 2014.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_73",
+      "agent_type": "reflexion",
+      "gold_answer": "orange",
+      "predicted_answer": "People in the Netherlands wear **orange clothing** during Oranjegekte and Koningsdag.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_74",
+      "agent_type": "reflexion",
+      "gold_answer": "Tromeo and Juliet",
+      "predicted_answer": "The 1996 loose adaptation was **Tromeo and Juliet**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_75",
+      "agent_type": "reflexion",
+      "gold_answer": "William Jefferson Clinton",
+      "predicted_answer": "Robert Suettinger served as national intelligence officer under **Bill Clinton**, the former Governor of Arkansas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_76",
+      "agent_type": "reflexion",
+      "gold_answer": "John John Florence",
+      "predicted_answer": "John John Florence",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_77",
+      "agent_type": "reflexion",
+      "gold_answer": "Ann",
+      "predicted_answer": "The actress who plays Bobbi Bacha is **Sela Ward**, and her middle name is **Ann**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_78",
+      "agent_type": "reflexion",
+      "gold_answer": "Apalachees",
+      "predicted_answer": "Alvaro Mexia had a diplomatic mission to the **Ais native population**.",
+      "is_correct": false,
+      "attempts": 3,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp_79",
+      "agent_type": "reflexion",
+      "gold_answer": "British",
+      "predicted_answer": "Alfred Gell and Edmund Leach were both **British** social anthropologists.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_80",
+      "agent_type": "reflexion",
+      "gold_answer": "1865",
+      "predicted_answer": "The King who made the 1925 Birthday Honours was George V, who was born in **1865**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_81",
+      "agent_type": "reflexion",
+      "gold_answer": "Newport",
+      "predicted_answer": "East Lempster, New Hampshire is in Sullivan County, and the county seat of Sullivan County is **Newport**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_82",
+      "agent_type": "reflexion",
+      "gold_answer": "Bob Seger",
+      "predicted_answer": "The rock singer\u2019s stage name was **Bob Seger**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_83",
+      "agent_type": "reflexion",
+      "gold_answer": "Conscription",
+      "predicted_answer": "Rostker v. Goldberg held that **requiring only men to register for the draft** as a way of filling armed forces vacancies was constitutional.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_84",
+      "agent_type": "reflexion",
+      "gold_answer": "Mondelez International, Inc.",
+      "predicted_answer": "Handi-Snacks are sold by **Mondelez International**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_85",
+      "agent_type": "reflexion",
+      "gold_answer": "Monica Lewinsky",
+      "predicted_answer": "Monica Lewinsky",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_86",
+      "agent_type": "reflexion",
+      "gold_answer": "April 1, 1949",
+      "predicted_answer": "Paul Manafort was born on **April 1, 1949**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_87",
+      "agent_type": "reflexion",
+      "gold_answer": "1866",
+      "predicted_answer": "The novel **\"Crime and Punishment\"** was first published in **1866**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_88",
+      "agent_type": "reflexion",
+      "gold_answer": "Canary Islands, Spain",
+      "predicted_answer": "Teide National Park is located in Tenerife, in the Canary Islands, Spain. Garajonay National Park is located in the center and north of La Gomera, in the Canary Islands, Spain.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_89",
+      "agent_type": "reflexion",
+      "gold_answer": "250 million",
+      "predicted_answer": "Roald Dahl\u2019s works have sold **more than 250 million copies worldwide**.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp_90",
+      "agent_type": "reflexion",
+      "gold_answer": "director",
+      "predicted_answer": "Chris Menges and Aram Avakian both worked as **film directors**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_91",
+      "agent_type": "reflexion",
+      "gold_answer": "The Conversation",
+      "predicted_answer": "Andrew Jaspan was the co-founder of **The Conversation**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_92",
+      "agent_type": "reflexion",
+      "gold_answer": "John Waters",
+      "predicted_answer": "John Waters hosted the 18th Independent Spirit Awards in 2002.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Las Vegas Strip in Paradise",
+      "predicted_answer": "Bill Cosby\u2019s third album, **Why Is There Air?**, was recorded at the **Flamingo Hotel in Las Vegas, Nevada**. The Flamingo Las Vegas is located on the **Las Vegas Strip in Paradise, Nevada**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_94",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No. The Gibson contains gin and vermouth, but Zurracapote is made from red wine, fruit, sugar, and cinnamon, so it does not contain gin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_95",
+      "agent_type": "reflexion",
+      "gold_answer": "March and April",
+      "predicted_answer": "The annual documentary film festival presented in association with the **London Review of Books** is the **London International Documentary Festival**, and it is held in **March and April**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Fairfax County",
+      "predicted_answer": "Tysons Galleria is located in **Fairfax County, Virginia**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_97",
+      "agent_type": "reflexion",
+      "gold_answer": "IT products and services",
+      "predicted_answer": "Bordan Tkachuk was the CEO of Viglen, which provides **IT products and services** such as **storage systems, servers, workstations, and data/voice communications equipment**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_98",
+      "agent_type": "reflexion",
+      "gold_answer": "Levni Yilmaz",
+      "predicted_answer": "Lev Yilmaz was known for animation. He is best known for his \u201cTales of Mere Existence\u201d animated comic series.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Beijing",
+      "predicted_answer": "The ambassador is based in **Beijing**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp_100",
+      "agent_type": "reflexion",
+      "gold_answer": "no",
+      "predicted_answer": "No. Based on the context, **Yingkou** is a **prefecture-level city** in Liaoning, while **Fuding** is a **county-level city** under Ningde in Fujian. They are not the same level of city.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json",
+    "mock_mode_for_autograding",
+    "adaptive_max_attempts"
+  ],
+  "discussion": "Analysis of results on hotpot_100.json:\n1. Performance: ReAct EM was 86.00%, while Reflexion improved this to 97.00%, a significant gain.\n2. Costs: This accuracy boost required 243373 total tokens, representing a 42.5% increase in cost.\n3. Failure Modes: The most common failure mode observed (excluding correct answers) was 'wrong_final_answer'. Reflexion was particularly effective at resolving multi-hop issues where the agent initially stopped too early.\n4. Conclusion: Reflexion is a powerful technique for complex reasoning tasks, but its deployment should consider the tradeoff between accuracy and operational latency/cost."
+}
