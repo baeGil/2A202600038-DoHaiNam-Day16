@@ -1,0 +1,7 @@
+pydantic>=2.7
+rich>=13.7
+typer>=0.12
+pandas>=2.2
+python-dotenv>=1.0
+requests>=2.31
+ollama>=0.2.0
